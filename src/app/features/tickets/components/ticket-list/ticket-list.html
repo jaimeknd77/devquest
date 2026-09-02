@@ -1,0 +1,7 @@
+@for (ticket of tickets; track ticket.id) {
+    <app-ticket-card 
+        [ticket]="ticket" 
+        (complete)="handleComplete(ticket)"
+        (reopen)="handleReopen(ticket)"
+    ></app-ticket-card>
+}

@@ -1,0 +1,9 @@
+<div>
+    <h3>{{ticket.id}} - {{ticket.title}}</h3>
+    <p>{{ticket.complexity}} ({{ticket.status}})</p>
+    @if (ticket.status !== TicketStatus.Completed) {
+        <button (click)="onComplete()">Complete</button>
+    } @else if (ticket.status === TicketStatus.Completed) {
+        <button (click)="onReopen()">Reopen</button>
+    }
+</div>
